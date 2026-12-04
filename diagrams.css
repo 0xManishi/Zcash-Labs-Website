@@ -1,0 +1,133 @@
+/* ---------- Step illustration animations ----------
+   Each diagram plays once when it scrolls into view (diagrams.js adds
+   .is-playing) and replays when hovered. The end state of every
+   animation is the "assembled" picture. Without JS the static
+   illustrations are shown as designed. */
+
+.step__art .diagram {
+  display: block;
+  width: 319.566px;
+  height: 246.938px;
+  overflow: hidden; /* pieces enter from the card's top edge */
+}
+@media (max-width: 900px) {
+  .step__art .diagram {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* 1. Understand the fit — the floating tile hovers, drops and locks in */
+.js .diagram--1 .d1-tile--drop {
+  transform: translate(0, 0);
+}
+.js .is-playing .diagram--1 .d1-tile--drop {
+  animation: d1-drop 1.5s cubic-bezier(0.4, 0, 0.2, 1) 0.25s both;
+}
+@keyframes d1-drop {
+  0%   { transform: translate(0, 0); }
+  30%  { transform: translate(0, -7px); }                    /* small lift  */
+  62%  { transform: translate(0, 37.35px); animation-timing-function: ease-out; } /* lands */
+  74%  { transform: translate(0, 33.5px); }                  /* tiny bounce */
+  86%  { transform: translate(0, 37.35px); }
+  100% { transform: translate(0, 37.35px); }                 /* fits the square */
+}
+/* The other tiles give a small "click" as the last one lands */
+.js .is-playing .diagram--1 .d1-tile:not(.d1-tile--drop) {
+  animation: d1-settle 0.35s ease-out 1.18s both;
+}
+@keyframes d1-settle {
+  0%, 100% { transform: translate(0, 0); }
+  45%      { transform: translate(0, 1.5px); }
+}
+
+/* 2. Define the approach — steps drop in from the bottom step up */
+.js .diagram--2 .d2-step {
+  opacity: 0;
+}
+.js .is-playing .diagram--2 .d2-step {
+  animation: d-drop-in 0.7s cubic-bezier(0.3, 0.7, 0.3, 1) both;
+  animation-delay: calc(0.15s + var(--i) * 0.16s);
+}
+
+/* 3. Build and support — slabs stack up, bottom first */
+.js .diagram--3 .d3-slab {
+  opacity: 0;
+}
+.js .is-playing .diagram--3 .d3-slab {
+  animation: d-stack 0.75s cubic-bezier(0.3, 0.7, 0.3, 1) both;
+  animation-delay: calc(0.15s + var(--i) * 0.2s);
+}
+
+/* 4. Help projects move forward — coins drop into a pyramid */
+.js .diagram--4 .d4-coin {
+  opacity: 0;
+}
+.js .is-playing .diagram--4 .d4-coin {
+  animation: d-coin 0.7s cubic-bezier(0.3, 0.7, 0.3, 1) both;
+  animation-delay: calc(0.15s + var(--i) * 0.14s);
+}
+
+@keyframes d-drop-in {
+  0%   { opacity: 0; transform: translate(0, -42px); }
+  45%  { opacity: 1; }
+  70%  { transform: translate(0, 2px); }
+  100% { opacity: 1; transform: translate(0, 0); }
+}
+@keyframes d-stack {
+  0%   { opacity: 0; transform: translate(0, -70px); }
+  40%  { opacity: 1; }
+  72%  { transform: translate(0, 2.5px); }
+  100% { opacity: 1; transform: translate(0, 0); }
+}
+@keyframes d-coin {
+  0%   { opacity: 0; transform: translate(0, -60px); }
+  40%  { opacity: 1; }
+  70%  { transform: translate(0, 3px); }
+  85%  { transform: translate(0, -1px); }
+  100% { opacity: 1; transform: translate(0, 0); }
+}
+
+/* Reduced motion: show the assembled pictures, no movement */
+@media (prefers-reduced-motion: reduce) {
+  .js .diagram--1 .d1-tile--drop,
+  .js .is-playing .diagram--1 .d1-tile--drop {
+    animation: none;
+    transform: translate(0, 37.35px);
+  }
+  .js .is-playing .diagram--1 .d1-tile,
+  .js .is-playing .diagram--2 .d2-step,
+  .js .is-playing .diagram--3 .d3-slab,
+  .js .is-playing .diagram--4 .d4-coin {
+    animation: none;
+  }
+  .js .diagram--2 .d2-step,
+  .js .diagram--3 .d3-slab,
+  .js .diagram--4 .d4-coin {
+    opacity: 1;
+  }
+}
+
+/* Brand dither: diagrams.js adds the #fx-dither filter and wraps each
+   diagram's moving pieces in .pieces */
+.step__art .diagram .pieces {
+  filter: url(#fx-dither);
+}
+
+/* Clean card: plain paper, no background tick pattern behind the dither */
+.step__art .diagram > g[opacity] {
+  display: none;
+}
+
+/* While a diagram plays it moves pre-dithered images of its pieces (diagrams.js) instead of
+   running the dither filter on every frame */
+.diagram .sprite { display: none; }
+.diagram.is-sprite .sprite { display: inline; }
+.diagram.is-sprite g[filter] { filter: none; }
+.diagram.is-sprite .d1-tile > :not(.sprite),
+.diagram.is-sprite .d2-step > :not(.sprite),
+.diagram.is-sprite .d3-slab > :not(.sprite),
+.diagram.is-sprite .d4-coin > :not(.sprite) { display: none; }
+.diagram .sprite image { image-rendering: pixelated; }
+/* Each illustration paints on its own layer, so a playing one never re-renders its neighbours */
+.step__art { contain: paint; will-change: transform; }

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog — Zcash Labs</title>
+  <meta name="description" content="Notes on what we're building at Zcash Labs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Zcash Labs" />
+  <meta property="og:title" content="Blog — Zcash Labs" />
+  <meta property="og:description" content="Notes on what we're building at Zcash Labs." />
+  <meta property="og:image" content="https://zcash-labs-v3.vercel.app/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-dark.svg" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="diagrams.css" />
+  <link rel="stylesheet" href="v3.css" />
+  <link rel="stylesheet" href="v3-2.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top__in">
+      <a class="top__logo" href="./" aria-label="Zcash Labs home"><img src="assets/brand/zcash-labs-logo-dark.svg" alt="Zcash Labs" width="180" height="35" /></a>
+      <nav class="nav" aria-label="Main"><a href="./">Home</a><a href="projects.html">Projects</a><a href="funding.html">Funding</a><a href="blog.html" aria-current="page">Blog</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap blog-wrap">
+    <div class="blog-hero blog-hero--row">
+      <h1 class="h-sec rv">Explore the blog</h1>
+      <div class="chips rv" role="group" aria-label="Filter posts">
+        <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip" data-filter="announcement" aria-pressed="false">Announcement</button>
+        <button type="button" class="chip" data-filter="infrastructure" aria-pressed="false">Infrastructure</button>
+      </div>
+    </div>
+    <div class="posts"><article class="post post--feature rv" data-tags="announcement infrastructure" style="--d:0.00s"><a href="blog-fastz.html"><div class="post__img"><img src="assets/cover-fastz.webp" alt="" width="908" height="492" /></div><div class="post__body"><h2 class="post__title">Announcing fastz.cash</h2><p class="post__ex">Today we are announcing rpc.fastz.cash, a blazing fast global indexer network running the next generation of wallet sync technology.</p><p class="post__meta">19 November 2026 &middot; Zcash Labs</p></div></a></article><article class="post rv" data-tags="infrastructure" style="--d:0.08s"><a href="blog-ztreamer.html"><div class="post__img"><img src="assets/cover-ztreamer.webp" alt="" width="908" height="492" loading="lazy" /></div><div class="post__body"><h2 class="post__title">ztreamer v0.2.0: Less, But Better!</h2><p class="post__ex">We have been actively pacing the development of ztreamer, and are really proud to share our new release v0.2.0.</p><p class="post__meta">18 November 2026 &middot; @distractedm1nd</p></div></a></article><article class="post rv" data-tags="announcement" style="--d:0.00s"><a href="blog-announcing-zcash-labs.html"><div class="post__img"><img src="assets/cover-zcash-labs.webp" alt="" width="908" height="492" loading="lazy" /></div><div class="post__body"><h2 class="post__title">Announcing Zcash Labs</h2><p class="post__ex">Today we announce Zcash Labs, an independent organization focused on solving technical integration challenges for businesses and institutions interested in Zcash.</p><p class="post__meta">6 August 2026 &middot; Zcash Labs</p></div></a></article></div>
+    <div class="blog-end"></div>
+  </main>
+
+  <footer class="mf" id="contact">
+    <div class="mf__sky">
+      <div class="wrap mf__cta rv">
+        <h2 class="mf__title">Start a conversation</h2>
+        <p class="mf__sub">Whether you&rsquo;re exploring Zcash for the first time or already working on an integration, we&rsquo;d like to hear what you have in mind. We work with projects, developers, and independent teams on everything from technical challenges to new products and infrastructure.</p>
+        <p class="mf__sub mf__sub--em">Tell us what you&rsquo;re building and we&rsquo;ll take it from there.</p>
+        <button type="button" class="mf__btn" data-copy="hello@zcashlabs.org" aria-label="hello@zcashlabs.org, click to copy"><span>hello@zcashlabs.org</span><svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      </div>
+    </div>
+    <canvas class="mf__glow" aria-hidden="true"></canvas>
+    <div class="mf__base">
+      <div class="wrap mf__grid">
+        <a class="mf__brand" href="./" aria-label="Zcash Labs home"><img src="assets/brand/zcash-labs-logo-dark.svg" alt="Zcash Labs" width="189" height="37" /></a>
+        <nav class="mf__cols" aria-label="Footer">
+          <div class="mf__col"><p class="mf__h">Explore</p><a href="./">Home</a><a href="projects.html">Projects</a><a href="funding.html">Funding</a><a href="blog.html">Blog</a></div>
+          <div class="mf__col"><p class="mf__h">Projects</p><a href="projects.html#ztreamer">ztreamer</a><a href="projects.html#fastz">fastz.cash</a><a href="projects.html#zypherpunk">Zypherpunk</a><a href="projects.html#zcashto">zcashto.cash</a></div>
+          <div class="mf__col"><p class="mf__h">Resources</p><a href="funding.html#how">How funding works</a><a href="funding.html#faq">FAQ</a><a href="brand.html">Brand</a></div>
+          <div class="mf__col"><p class="mf__h">Connect</p><a href="https://x.com/ZcashLabs" target="_blank" rel="noopener">X</a><a href="https://github.com/zcashlabs" target="_blank" rel="noopener">GitHub</a><button type="button" data-copy="hello@zcashlabs.org" aria-label="hello@zcashlabs.org, click to copy">Email</button></div>
+        </nav>
+      </div>
+      <div class="wrap mf__bottom">
+        <p class="mf__copy">&copy; 2026 Zcash Labs. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="diagrams.js" defer></script>
+  <script src="v3.js" defer></script>
+  <script src="v3-2.js" defer></script>
+</body>
+</html>

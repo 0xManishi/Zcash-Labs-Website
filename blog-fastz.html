@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Announcing fastz.cash — Zcash Labs</title>
+  <meta name="description" content="Today we are announcing rpc.fastz.cash, a blazing fast global indexer network running the next generation of wallet sync technology." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Zcash Labs" />
+  <meta property="og:title" content="Announcing fastz.cash — Zcash Labs" />
+  <meta property="og:description" content="Today we are announcing rpc.fastz.cash, a blazing fast global indexer network running the next generation of wallet sync technology." />
+  <meta property="og:image" content="https://zcash-labs-v3.vercel.app/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-dark.svg" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="diagrams.css" />
+  <link rel="stylesheet" href="v3.css" />
+  <link rel="stylesheet" href="v3-2.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top__in">
+      <a class="top__logo" href="./" aria-label="Zcash Labs home"><img src="assets/brand/zcash-labs-logo-dark.svg" alt="Zcash Labs" width="180" height="35" /></a>
+      <nav class="nav" aria-label="Main"><a href="./">Home</a><a href="projects.html">Projects</a><a href="funding.html">Funding</a><a href="blog.html" aria-current="page">Blog</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="wrap art" aria-labelledby="post-title">
+      <a class="art__back rv" href="blog.html">&larr; All posts</a>
+      <h1 class="h-hero art__title rv" id="post-title">Announcing fastz.cash</h1>
+      <div class="art__byline rv">
+          <span class="article__who"><img class="article__avatar" src="assets/logo-dark.svg" alt="" width="24" height="24" /><span class="article__author">Zcash Labs</span></span>
+          <span class="article__when"><time datetime="2026-11-19">19 November 2026</time><span class="article__dot" aria-hidden="true"></span><span>2 min read</span></span>
+          <span class="article__tag">Announcement</span>
+        </div>
+      <figure class="art__hero rv"><img src="assets/cover-fastz.webp" alt="" width="908" height="492" /></figure>
+      <div class="art__body"><p>Today we are announcing <a href="https://rpc.fastz.cash/" target="_blank" rel="noopener">rpc.fastz.cash</a>, a blazing fast global indexer network running the next generation of wallet sync technology.</p>
+<p>Using our indexer network enables you to operate with state-of-the-art wallet sync technology. fastz.cash will double as the proving grounds for new lightwallet protocols, performance optimizations, and privacy upgrades designed to scale shielded transactions.</p>
+<p>We run <a href="https://github.com/zcashlabs/ztreamer" target="_blank" rel="noopener">ztreamer</a> by default, so your wallet <a href="https://ztreamer.sh/benchmarks" target="_blank" rel="noopener">syncs faster</a> with minimal resource overhead and low latency. We also run <a href="https://x.com/ValarGroup" target="_blank" rel="noopener">@ValarGroup</a>’s <a href="https://x.com/zkDragon/status/2120504000718258656" target="_blank" rel="noopener">wallet-pir</a> service, available today for private sync queries using Vizor to enhance user privacy and prevent metadata leakage during sync.</p>
+<p>Learn more and see which endpoint is closest to you here at <a href="https://status.fastz.cash/" target="_blank" rel="noopener">status.fastz.cash</a>.</p>
+<h2>Where we run</h2>
+<p>We currently run bare-metal edge servers in Frankfurt, London, Virginia, Oregon, São Paulo, Singapore and Osaka. Each region runs its own full node and its own ztreamer index. TLS goes all the way to the node instead of terminating at the load balancer, protecting your request through the network.</p>
+<p>We measured from 800 probes worldwide on November 19. Median time to first response for a GetLatestBlock call worldwide was 35ms.</p>
+<p>We are actively expanding our network and will be adding more endpoints shortly, bringing more cities to the edge.</p>
+<h2>What makes it fast?</h2>
+<ul>
+<li><strong>Answers from a local index.</strong> ztreamer keeps the compact chain data in its own index and answers from it. Our server adds about 2 ms on top of the network round trip.</li>
+<li><strong>Small footprint.</strong> A ztreamer index is about 18 GB, next to about 270 GB for the full node state, which can be hosted further away. This lets us add new cities to the edge cheaply.</li>
+<li><strong>Fast bootstrap.</strong> A new region imports a signed index snapshot instead of rebuilding from genesis, then follows the chain head.</li>
+<li><strong>Block ranges</strong> <a href="https://ztreamer.sh/benchmarks" target="_blank" rel="noopener">sync up to 3x faster</a> than on LWD’s latest release, and our concurrent throughput lets us serve more wallets with less nodes.</li>
+</ul>
+<h2>What is next?</h2>
+<p>fastz.cash is where we are bringing the most performant indexing network to Zcash. Our goal is to build and power infrastructure that enables fast, secure, private, and smooth UX for all Zcash wallet users. We are developing new protocol features and performance techniques, which will all be available from day zero on fastz.cash.</p>
+<p>We would love to hear from you. If you have any feedback or any queries related to our infrastructure and services, contact us at: <a class="copy-mail" href="mailto:hello@zcashlabs.org" data-copy="hello@zcashlabs.org" aria-label="hello@zcashlabs.org, click to copy">hello@zcashlabs.org</a> or reach out to us on X at <a href="https://x.com/ZcashLabs" target="_blank" rel="noopener">@ZcashLabs</a>.</p></div>
+      <nav class="art__links" aria-label="Links"><a href="https://status.fastz.cash/" target="_blank" rel="noopener">Status page</a></nav>
+    </article>
+    <section class="wrap sec art-more" aria-labelledby="more-title">
+      <div class="sec__head"><h2 class="h-sec rv" id="more-title">More from the blog</h2></div>
+      <div class="posts"><article class="post rv" data-tags="infrastructure" style="--d:0.08s"><a href="blog-ztreamer.html"><div class="post__img"><img src="assets/cover-ztreamer.webp" alt="" width="908" height="492" loading="lazy" /></div><div class="post__body"><h2 class="post__title">ztreamer v0.2.0: Less, But Better!</h2><p class="post__ex">We have been actively pacing the development of ztreamer, and are really proud to share our new release v0.2.0.</p><p class="post__meta">18 November 2026 &middot; @distractedm1nd</p></div></a></article><article class="post rv" data-tags="announcement" style="--d:0.08s"><a href="blog-announcing-zcash-labs.html"><div class="post__img"><img src="assets/cover-zcash-labs.webp" alt="" width="908" height="492" loading="lazy" /></div><div class="post__body"><h2 class="post__title">Announcing Zcash Labs</h2><p class="post__ex">Today we announce Zcash Labs, an independent organization focused on solving technical integration challenges for businesses and institutions interested in Zcash.</p><p class="post__meta">6 August 2026 &middot; Zcash Labs</p></div></a></article></div>
+    </section>
+    <div class="blog-end"></div>
+  </main>
+
+  <footer class="mf" id="contact">
+    <div class="mf__sky">
+      <div class="wrap mf__cta rv">
+        <h2 class="mf__title">Start a conversation</h2>
+        <p class="mf__sub">Whether you&rsquo;re exploring Zcash for the first time or already working on an integration, we&rsquo;d like to hear what you have in mind. We work with projects, developers, and independent teams on everything from technical challenges to new products and infrastructure.</p>
+        <p class="mf__sub mf__sub--em">Tell us what you&rsquo;re building and we&rsquo;ll take it from there.</p>
+        <button type="button" class="mf__btn" data-copy="hello@zcashlabs.org" aria-label="hello@zcashlabs.org, click to copy"><span>hello@zcashlabs.org</span><svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      </div>
+    </div>
+    <canvas class="mf__glow" aria-hidden="true"></canvas>
+    <div class="mf__base">
+      <div class="wrap mf__grid">
+        <a class="mf__brand" href="./" aria-label="Zcash Labs home"><img src="assets/brand/zcash-labs-logo-dark.svg" alt="Zcash Labs" width="189" height="37" /></a>
+        <nav class="mf__cols" aria-label="Footer">
+          <div class="mf__col"><p class="mf__h">Explore</p><a href="./">Home</a><a href="projects.html">Projects</a><a href="funding.html">Funding</a><a href="blog.html">Blog</a></div>
+          <div class="mf__col"><p class="mf__h">Projects</p><a href="projects.html#ztreamer">ztreamer</a><a href="projects.html#fastz">fastz.cash</a><a href="projects.html#zypherpunk">Zypherpunk</a><a href="projects.html#zcashto">zcashto.cash</a></div>
+          <div class="mf__col"><p class="mf__h">Resources</p><a href="funding.html#how">How funding works</a><a href="funding.html#faq">FAQ</a><a href="brand.html">Brand</a></div>
+          <div class="mf__col"><p class="mf__h">Connect</p><a href="https://x.com/ZcashLabs" target="_blank" rel="noopener">X</a><a href="https://github.com/zcashlabs" target="_blank" rel="noopener">GitHub</a><button type="button" data-copy="hello@zcashlabs.org" aria-label="hello@zcashlabs.org, click to copy">Email</button></div>
+        </nav>
+      </div>
+      <div class="wrap mf__bottom">
+        <p class="mf__copy">&copy; 2026 Zcash Labs. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="diagrams.js" defer></script>
+  <script src="v3.js" defer></script>
+  <script src="v3-2.js" defer></script>
+</body>
+</html>

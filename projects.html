@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects — Zcash Labs</title>
+  <meta name="description" content="The tools, infrastructure and communities Zcash Labs builds and supports." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Zcash Labs" />
+  <meta property="og:title" content="Projects — Zcash Labs" />
+  <meta property="og:description" content="The tools, infrastructure and communities Zcash Labs builds and supports." />
+  <meta property="og:image" content="https://zcash-labs-v3.vercel.app/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-dark.svg" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="diagrams.css" />
+  <link rel="stylesheet" href="v3.css" />
+  <link rel="stylesheet" href="v3-2.css" />
+<style>
+.pjx { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 96px; padding-top: 74px; align-items: start; }
+.pjx__side { position: sticky; top: 88px; }
+.pjx__title { font-size: 38px; line-height: 42px; letter-spacing: -1px; }
+.pj__lede { margin-top: 20px; font-size: 14px; line-height: 24px; color: #6f6f6f; }
+.pj__lede p + p { margin-top: 12px; }
+.lede.pj__lede { margin-left: 0; justify-self: auto; padding-top: 0; max-width: none; }
+.pjx__label { margin-top: 40px; font: 400 16px/24px var(--serif); color: #8a8a8a; }
+.pjx__list { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.pjx__list a { display: grid; grid-template-columns: 28px 1fr; column-gap: 8px; padding: 12px 0; border-bottom: 1px solid var(--line); color: #8a8a8a; text-decoration: none; transition: color .2s; }
+.pjx__list a:hover { color: var(--ink); }
+.pjx__n { font-size: 12px; line-height: 24px; font-variant-numeric: tabular-nums; }
+.pjx__nm { font-size: 16px; line-height: 24px; letter-spacing: -.16px; }
+.pjx__tag { grid-column: 2; font-size: 13px; line-height: 20px; color: #a0a0a0; }
+.pjx__list a.is-active { color: var(--ink); }
+.pjx__list a.is-active .pjx__nm { font-weight: 500; }
+.pjx__list a.is-active .pjx__tag { color: #6f6f6f; }
+.pjx__stage { min-width: 0; padding-top: 6px; }
+.pjx__item { display: none; }
+.pjx__item.is-current { display: block; }
+.pjx__item.is-entering .pjx__logo, .pjx__item.is-entering .pjx__copy, .pjx__item.is-entering .pjx__foot { animation: pjx-in .7s cubic-bezier(.2,.75,.15,1) both; }
+.pjx__item.is-entering .pjx__copy { animation-delay: .08s; }
+.pjx__item.is-entering .pjx__foot { animation-delay: .16s; }
+@keyframes pjx-in { from { opacity: 0; transform: translateY(14px); } }
+.pjx__logo { display: flex; align-items: center; height: 48px; }
+.pjx__logo img { height: 44px; width: auto; filter: brightness(0); }
+.pjx__logo .zto { display: inline-flex; align-items: center; gap: 10px; font-size: 32px; }
+.pjx__logo .zto img { width: 42px; height: 42px; }
+.pjx__copy { margin-top: 40px; max-width: 620px; font-size: 14px; line-height: 24px; color: #6f6f6f; }
+.lede.pjx__copy { margin-left: 0; padding-top: 0; justify-self: auto; }
+.pjx__copy p + p { margin-top: 24px; }
+.pjx__copy strong { color: var(--ink); font-weight: 500; }
+.pjx__foot { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 48px; max-width: 620px; flex-wrap: wrap; }
+.pjx__links { display: flex; gap: 32px; flex-wrap: wrap; }
+.pjx__links a, .pjx__next { font-size: 16px; line-height: 24px; color: var(--ink); text-decoration: none; transition: opacity .15s; }
+.pjx__links a:hover, .pjx__next:hover { opacity: .55; }
+.pjx__next { color: #8a8a8a; }
+@media (max-width: 900px) {
+  .pjx { grid-template-columns: 1fr; gap: 48px; padding-top: 40px; }
+  .pjx__side { position: static; }
+  .pjx__title { font-size: 30px; line-height: 34px; letter-spacing: -.8px; }
+  .pjx__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 16px; border-top: 0; }
+  .pjx__list a { border-top: 1px solid var(--line); border-bottom: 0; }
+  .pjx__tag { display: none; }
+  .pjx__logo img { height: 34px; }
+  .pjx__logo .zto { font-size: 24px; }
+  .pjx__logo .zto img { width: 32px; height: 32px; }
+}
+.pjx__logo .zto { color: var(--ink); opacity: 1; } .pjx__logo .zto i { color: #8a8a8a; }
+/* list: logos instead of names, grey until active */
+.pjx__nm { display: flex; align-items: center; height: 28px; }
+.pjx__nm img { height: 20px; width: auto; filter: brightness(0); opacity: .38; transition: opacity .2s; }
+.pjx__nm .zto { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; color: var(--ink); opacity: .38; transition: opacity .2s; }
+.pjx__nm .zto img { width: 19px; height: 19px; opacity: 1; }
+.pjx__n { line-height: 28px; }
+.pjx__list a:hover .pjx__nm img, .pjx__list a:hover .pjx__nm .zto { opacity: .7; }
+.pjx__list a.is-active .pjx__nm img, .pjx__list a.is-active .pjx__nm .zto { opacity: 1; }
+.pjx__tag { margin-top: 4px; }
+@media (max-width: 900px) { .pjx__nm img { height: 16px; } .pjx__nm .zto { font-size: 12px; } .pjx__nm .zto img { width: 15px; height: 15px; } }
+/* ---------- project list: tidy rows, even logos, clear active state ---------- */
+.pjx__list { border-top: 0; display: grid; gap: 4px; }
+.pjx__list a { position: relative; grid-template-columns: 30px 1fr 20px; grid-template-rows: auto auto; align-items: center; column-gap: 10px; row-gap: 6px; padding: 16px 16px 16px 14px; border: 0; border-radius: 6px; transition: background .2s, color .2s; }
+.pjx__list li + li a::before { content: ""; position: absolute; left: 14px; right: 14px; top: -2px; height: 1px; background: var(--line); }
+.pjx__list a:hover { background: #f6f6f6; }
+.pjx__list a.is-active { background: #f2f2f2; }
+.pjx__list a.is-active::before, .pjx__list a:hover::before, .pjx__list li:has(a.is-active) + li a::before, .pjx__list li:has(a:hover) + li a::before { opacity: 0; }
+.pjx__n { grid-row: 1; font-size: 12px; line-height: 22px; color: #a6a6a6; }
+.pjx__list a.is-active .pjx__n { color: var(--ink); }
+.pjx__nm { grid-row: 1; grid-column: 2; height: 22px; }
+.pjx__nm img { height: 18px; opacity: .45; filter: brightness(0); }
+.pjx__nm img.logo--zypher { height: 16px; }
+.pjx__nm img.logo--fastz { height: 19px; }
+.pjx__nm .zto { font-size: 14px; letter-spacing: -.2px; opacity: .45; }
+.pjx__nm .zto img { width: 17px; height: 17px; }
+.pjx__tag { grid-row: 2; grid-column: 2; margin-top: 0; font-size: 13px; line-height: 18px; color: #9a9a9a; }
+.pjx__go { grid-row: 1 / span 2; grid-column: 3; justify-self: end; font-size: 15px; color: var(--ink); opacity: 0; transform: translateX(-6px); transition: opacity .2s, transform .25s; }
+.pjx__list a:hover .pjx__go { opacity: .4; transform: none; }
+.pjx__list a.is-active .pjx__go { opacity: 1; transform: none; }
+.pjx__list a:hover .pjx__nm img, .pjx__list a:hover .pjx__nm .zto { opacity: .75; }
+.pjx__list a.is-active .pjx__nm img, .pjx__list a.is-active .pjx__nm .zto { opacity: 1; }
+.pjx__list a.is-active .pjx__tag { color: #6f6f6f; }
+.pjx__list a.is-active .pjx__nm { font-weight: 400; }
+@media (max-width: 900px) {
+  .pjx__list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .pjx__list li + li a::before { display: none; }
+  .pjx__list a { grid-template-columns: 24px 1fr; padding: 12px; border: 1px solid var(--line); }
+  .pjx__list a.is-active { border-color: transparent; }
+  .pjx__go { display: none; }
+  .pjx__nm img { height: 15px; } .pjx__nm img.logo--zypher { height: 13px; } .pjx__nm .zto { font-size: 12px; } .pjx__nm .zto img { width: 14px; height: 14px; }
+}
+/* list: white rows, no fills; hover and the selected row turn fully black */
+.pjx__label { color: var(--ink); }
+.pjx__list a, .pjx__list a:hover, .pjx__list a.is-active { background: none; }
+.pjx__list li + li a::before { opacity: 1 !important; }
+.pjx__list a:hover .pjx__n, .pjx__list a:hover .pjx__tag, .pjx__list a.is-active .pjx__n, .pjx__list a.is-active .pjx__tag { color: var(--ink); }
+.pjx__list a:hover .pjx__nm img, .pjx__list a:hover .pjx__nm .zto, .pjx__list a.is-active .pjx__nm img, .pjx__list a.is-active .pjx__nm .zto { opacity: 1; }
+.pjx__list a:hover .pjx__go, .pjx__list a.is-active .pjx__go { opacity: 1; transform: none; }
+@media (max-width: 900px) { .pjx__list a.is-active { border-color: var(--ink); } }
+.pjx__list li + li a::before { display: none !important; }
+</style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top__in">
+      <a class="top__logo" href="./" aria-label="Zcash Labs home"><img src="assets/brand/zcash-labs-logo-dark.svg" alt="Zcash Labs" width="180" height="35" /></a>
+      <nav class="nav" aria-label="Main"><a href="./">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="funding.html">Funding</a><a href="blog.html">Blog</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap pjx" aria-labelledby="page-title">
+      <aside class="pjx__side">
+        <h1 class="h-sec pjx__title" id="page-title">Projects &amp;<br />infrastructure</h1>
+        <div class="lede pj__lede">
+          <p>Building the tools, infrastructure and communities that Zcash needs to grow.</p>
+          <p>Some of these we build and run ourselves. Others we fund upfront and support until they can stand on their own.</p>
+        </div>
+        <p class="pjx__label">All projects</p><ul class="pjx__list"><li><a href="#ztreamer" data-pj="ztreamer"><span class="pjx__n">01</span><span class="pjx__nm" aria-label="ztreamer"><img class="logo--ztreamer" src="assets/ztreamer.svg" alt="ztreamer" width="259" height="55" /></span><span class="pjx__tag">Indexer and light-wallet server</span><span class="pjx__go" aria-hidden="true">&rarr;</span></a></li><li><a href="#fastz" data-pj="fastz"><span class="pjx__n">02</span><span class="pjx__nm" aria-label="fastz.cash"><img class="logo--fastz" src="assets/fastz.svg" alt="fastz.cash" width="206" height="47" /></span><span class="pjx__tag">Global indexer network</span><span class="pjx__go" aria-hidden="true">&rarr;</span></a></li><li><a href="#zypherpunk" data-pj="zypherpunk"><span class="pjx__n">03</span><span class="pjx__nm" aria-label="Zypherpunk"><img class="logo--zypher" src="assets/zypherpunk.svg" alt="Zypherpunk" width="225" height="41" /></span><span class="pjx__tag">Builder and creator community</span><span class="pjx__go" aria-hidden="true">&rarr;</span></a></li><li><a href="#zcashto" data-pj="zcashto"><span class="pjx__n">04</span><span class="pjx__nm" aria-label="zcashto.cash"><span class="zto"><img src="assets/zcashto.png" alt="" width="42" height="42" /><span>zcash<i>to</i>.cash</span></span></span><span class="pjx__tag">ZEC to everyday cash</span><span class="pjx__go" aria-hidden="true">&rarr;</span></a></li></ul>
+      </aside>
+      <div class="pjx__stage">
+        <article class="pjx__item" id="ztreamer" aria-label="ztreamer">
+          <div class="pjx__logo"><img class="logo--ztreamer" src="assets/ztreamer.svg" alt="ztreamer" width="259" height="55" /></div>
+          <div class="lede pjx__copy"><p>ztreamer is a high-performance <strong>Zcash indexer and light-wallet server</strong>, built by Zcash Labs. It reads the chain from a Zakura node, writes a compact index, and serves the standard light-wallet protocol from that index.</p>
+          <p>It is built to take a wallet server from genesis to serving light wallets in minutes rather than hours. Since v0.2.0 it can also run without a local archive node, syncing from snapshots, from another ztreamer peer over P2P or from a remote Zakura node, and its new tree-state storage serves GetTreeState over 3,000x faster for only about 300 MB extra.</p>
+          <p>ztreamer is open source under the MIT and Apache 2.0 licences. It runs as a single process, with an embedded node or against a remote one, and ships with a Docker image for simple deployment.</p></div>
+          <div class="pjx__foot"><nav class="pjx__links" aria-label="ztreamer links"><a href="https://ztreamer.sh/" target="_blank" rel="noopener">Website<span aria-hidden="true"> &#8599;</span></a><a href="https://x.com/ZcashLabs/status/2123159715320303727" target="_blank" rel="noopener">Announcement<span aria-hidden="true"> &#8599;</span></a><a href="https://github.com/zcashlabs/ztreamer" target="_blank" rel="noopener">GitHub<span aria-hidden="true"> &#8599;</span></a></nav><a class="pjx__next" href="#fastz" data-pj="fastz">fastz.cash <span aria-hidden="true">&rarr;</span></a></div>
+        </article>
+        <article class="pjx__item" id="fastz" aria-label="fastz.cash">
+          <div class="pjx__logo"><img class="logo--fastz" src="assets/fastz.svg" alt="fastz.cash" width="206" height="47" /></div>
+          <div class="lede pjx__copy"><p>fastz.cash is Zcash Labs' <strong>global indexer network</strong>, built for fast Zcash wallet sync wherever you are.</p>
+          <p>It runs ztreamer by default on bare-metal edge servers in Frankfurt, London, Virginia, Oregon, São Paulo, Singapore and Osaka, each with its own full node and index. Valar Group's wallet-pir service is available for private sync queries, so a wallet can fetch what it needs without leaking metadata.</p>
+          <p>A live status page shows each region's block height, latency, uptime and incidents, and points you to the closest endpoint for your wallet.</p></div>
+          <div class="pjx__foot"><nav class="pjx__links" aria-label="fastz.cash links"><a href="https://status.fastz.cash/" target="_blank" rel="noopener">Website<span aria-hidden="true"> &#8599;</span></a><a href="https://x.com/ZcashLabs/status/2123538688051454032" target="_blank" rel="noopener">Announcement<span aria-hidden="true"> &#8599;</span></a></nav><a class="pjx__next" href="#zypherpunk" data-pj="zypherpunk">Zypherpunk <span aria-hidden="true">&rarr;</span></a></div>
+        </article>
+        <article class="pjx__item" id="zypherpunk" aria-label="Zypherpunk">
+          <div class="pjx__logo"><img class="logo--zypher" src="assets/zypherpunk.svg" alt="Zypherpunk" width="225" height="41" /></div>
+          <div class="lede pjx__copy"><p>Zypherpunk is <strong>your gateway to Zcash</strong>: an entry point for new builders, researchers and creators to learn, contribute, meet like-minded people and earn their first ZEC along the way.</p>
+          <p>Dozens of developers already contribute through Zypherpunk, building projects like thus-spoke-zakura together in the open, alongside content and media that speed up developer education for Zcash.</p>
+          <p>It also runs events, meetups and hackathons that bring more technical talent to Zcash and connect the most promising projects with mentoring and funding, with events hosted so far in Berkeley, San Francisco and Mumbai.</p></div>
+          <div class="pjx__foot"><nav class="pjx__links" aria-label="Zypherpunk links"><a href="https://x.com/zypherpunks" target="_blank" rel="noopener">X<span aria-hidden="true"> &#8599;</span></a></nav><a class="pjx__next" href="#zcashto" data-pj="zcashto">zcashto.cash <span aria-hidden="true">&rarr;</span></a></div>
+        </article>
+        <article class="pjx__item" id="zcashto" aria-label="zcashto.cash">
+          <div class="pjx__logo"><span class="zto"><img src="assets/zcashto.png" alt="" width="42" height="42" /><span>zcash<i>to</i>.cash</span></span></div>
+          <div class="lede pjx__copy"><p>zcashto.cash is a simple way to <strong>turn ZEC into everyday cash</strong>.</p>
+          <p>It routes ZEC to USDC on Base, then lets you review a peer-to-peer cash-out to a supported payment app before anything is sent.</p>
+          <p>The site describes its flow as privacy&#8209;honest: each step is shown up front, so moving from Zcash to spendable money involves no guesswork.</p></div>
+          <div class="pjx__foot"><nav class="pjx__links" aria-label="zcashto.cash links"><a href="https://zcashto.cash/" target="_blank" rel="noopener">Website<span aria-hidden="true"> &#8599;</span></a></nav><a class="pjx__next" href="#ztreamer" data-pj="ztreamer">ztreamer <span aria-hidden="true">&rarr;</span></a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mf" id="contact">
+    <div class="mf__sky">
+      <div class="wrap mf__cta rv">
+        <h2 class="mf__title">Start a conversation</h2>
+        <p class="mf__sub">Whether you&rsquo;re exploring Zcash for the first time or already working on an integration, we&rsquo;d like to hear what you have in mind. We work with projects, developers, and independent teams on everything from technical challenges to new products and infrastructure.</p>
+        <p class="mf__sub mf__sub--em">Tell us what you&rsquo;re building and we&rsquo;ll take it from there.</p>
+        <button type="button" class="mf__btn" data-copy="hello@zcashlabs.org" aria-label="hello@zcashlabs.org, click to copy"><span>hello@zcashlabs.org</span><svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      </div>
+    </div>
+    <canvas class="mf__glow" aria-hidden="true"></canvas>
+    <div class="mf__base">
+      <div class="wrap mf__grid">
+        <a class="mf__brand" href="./" aria-label="Zcash Labs home"><img src="assets/brand/zcash-labs-logo-dark.svg" alt="Zcash Labs" width="189" height="37" /></a>
+        <nav class="mf__cols" aria-label="Footer">
+          <div class="mf__col"><p class="mf__h">Explore</p><a href="./">Home</a><a href="projects.html">Projects</a><a href="funding.html">Funding</a><a href="blog.html">Blog</a></div>
+          <div class="mf__col"><p class="mf__h">Projects</p><a href="projects.html#ztreamer">ztreamer</a><a href="projects.html#fastz">fastz.cash</a><a href="projects.html#zypherpunk">Zypherpunk</a><a href="projects.html#zcashto">zcashto.cash</a></div>
+          <div class="mf__col"><p class="mf__h">Resources</p><a href="funding.html#how">How funding works</a><a href="funding.html#faq">FAQ</a><a href="brand.html">Brand</a></div>
+          <div class="mf__col"><p class="mf__h">Connect</p><a href="https://x.com/ZcashLabs" target="_blank" rel="noopener">X</a><a href="https://github.com/zcashlabs" target="_blank" rel="noopener">GitHub</a><button type="button" data-copy="hello@zcashlabs.org" aria-label="hello@zcashlabs.org, click to copy">Email</button></div>
+        </nav>
+      </div>
+      <div class="wrap mf__bottom">
+        <p class="mf__copy">&copy; 2026 Zcash Labs. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="diagrams.js" defer></script>
+  <script src="v3.js" defer></script>
+  <script src="v3-2.js" defer></script>
+<script>
+(function () {
+  var items = [].slice.call(document.querySelectorAll('.pjx__item')), links = [].slice.call(document.querySelectorAll('.pjx__list a'));
+  if (!items.length) return;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function find(id) { for (var i = 0; i < items.length; i++) if (items[i].id === id) return items[i]; return null; }
+  function show(id, anim) {
+    var t = find(id) || items[0];
+    items.forEach(function (it) { it.classList.toggle('is-current', it === t); it.classList.remove('is-entering'); });
+    links.forEach(function (a) { var on = a.getAttribute('data-pj') === t.id; a.classList.toggle('is-active', on); if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    if (anim && !reduce) { void t.offsetWidth; t.classList.add('is-entering'); }
+    return t;
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-pj]'); if (!a) return;
+    e.preventDefault(); var id = a.getAttribute('data-pj');
+    history.pushState(null, '', '#' + id); show(id, true);
+    var top = document.querySelector('.pjx').getBoundingClientRect().top + scrollY - 80;
+    if (scrollY > top) scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
+  });
+  addEventListener('popstate', function () { show(location.hash.slice(1), true); });
+
+  show(location.hash.slice(1), false);
+})();
+</script>
+</body>
+</html>

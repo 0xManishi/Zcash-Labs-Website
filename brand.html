@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brand assets — Zcash Labs</title>
+  <meta name="description" content="Zcash Labs logos, colours and type, for anyone writing about us or designing with us." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Zcash Labs" />
+  <meta property="og:title" content="Brand assets — Zcash Labs" />
+  <meta property="og:description" content="Zcash Labs logos, colours and type, for anyone writing about us or designing with us." />
+  <meta property="og:image" content="https://zcash-labs-v3.vercel.app/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-dark.svg" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="diagrams.css" />
+  <link rel="stylesheet" href="v3.css" />
+  <link rel="stylesheet" href="v3-2.css" />
+<style>
+/* hero: title, intro and the kit button stacked on the left, like Funding and Projects */
+.hero.hero--brand { display: block; padding-top: 74px; }
+.hero--brand .lede { margin: 24px 0 0; padding: 0; max-width: 489px; justify-self: auto; color: #6f6f6f; }
+.hero--brand .hero__cta { margin-top: 28px; }
+.hero--brand .hero__cta .btn { height: 44px; padding: 0 18px; border-radius: 4px; font-size: 16px; font-weight: 500; }
+/* small labels read like the other column labels on the site */
+.minor { margin: 56px 0 16px; font: 400 16px/24px var(--serif); color: var(--ink); }
+/* one drawing language: square frames on a hairline grid, dots where the lines meet */
+.tiles, .sws, .fonts, .illo__art { position: relative; gap: 0; border: 1px solid var(--line); }
+.tiles::after, .sws::after, .fonts::after, .illo__art::after { content: ""; position: absolute; inset: -4px; pointer-events: none; z-index: 1; background:
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) left top / 7px 7px no-repeat,
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) right top / 7px 7px no-repeat,
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) left bottom / 7px 7px no-repeat,
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) right bottom / 7px 7px no-repeat; }
+.tiles::after, .fonts::after { background:
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) left top / 7px 7px no-repeat,
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) right top / 7px 7px no-repeat,
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) left bottom / 7px 7px no-repeat,
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) right bottom / 7px 7px no-repeat,
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) center top / 7px 7px no-repeat,
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) center bottom / 7px 7px no-repeat; }
+.tile, .fcard2 { border: 0; border-radius: 0; }
+.tile + .tile, .fcard2 + .fcard2 { border-left: 1px solid var(--line); }
+.tile__stage { height: 240px; }
+.tile__foot { padding: 14px 20px; font-size: 13px; }
+.sw2 { height: 200px; padding: 20px; border-radius: 0; box-shadow: none; }
+.sw2 + .sw2 { border-left: 1px solid var(--line); }
+.sw2--dark + .sw2--dark { border-left-color: rgba(255,255,255,.08); }
+.sw2__name { font-size: 14px; }
+.fcard2 { padding: 32px; }
+.fcard2__chars { border-top-color: var(--line); }
+.illo__art { background: #fff; }
+.illo__art svg { mix-blend-mode: normal; }
+/* type scale: every row set in the size it describes */
+.scale li { align-items: center; padding: 24px 0; }
+.scale .h-hero, .scale .h-sec { margin: 0; }
+.scale__sub { font-size: 16px; line-height: 24px; letter-spacing: -.1px; color: #6f6f6f; }
+.scale__title { font-size: 14px; line-height: 24px; font-weight: 500; }
+.scale__body { font-size: 14px; line-height: 24px; color: #6f6f6f; }
+.scale__spec { font-size: 13px; color: #8a8a8a; white-space: nowrap; }
+@media (max-width: 760px) {
+  .hero.hero--brand { padding-top: 40px; }
+  .tile + .tile, .fcard2 + .fcard2 { border-left: 0; border-top: 1px solid var(--line); }
+  .tiles::after, .fonts::after { background:
+    radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) left top / 7px 7px no-repeat,
+    radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) right top / 7px 7px no-repeat,
+    radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) left bottom / 7px 7px no-repeat,
+    radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) right bottom / 7px 7px no-repeat; }
+  .tile__stage { height: 180px; }
+  .sw2 { height: 120px; }
+  .sw2 + .sw2 { border-left: 0; }
+  .sws { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sw2:nth-child(even) { border-left: 1px solid var(--line); }
+  .sw2:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .sw2:last-child:nth-child(odd) { grid-column: span 2; }
+  .fcard2 { padding: 24px; }
+  .scale li { align-items: flex-start; }
+  .scale__spec { white-space: normal; }
+}
+/* hero centred */
+.hero.hero--brand { text-align: center; }
+.hero--brand .lede { margin-inline: auto; }
+.minor.minor--first { margin-top: 0; }
+/* illustration: loops through the site's dithered drawings, each building in */
+.illo__stage { position: relative; display: grid; place-items: center; aspect-ratio: 4 / 3; background: #fff; border: 1px solid var(--line); }
+.illo__stage::after { content: ""; position: absolute; inset: -4px; pointer-events: none; background:
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) left top / 7px 7px no-repeat,
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) right top / 7px 7px no-repeat,
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) left bottom / 7px 7px no-repeat,
+  radial-gradient(circle, #9a9a9a 2.2px, transparent 2.8px) right bottom / 7px 7px no-repeat; }
+.loop-art { grid-area: 1 / 1; overflow: visible; opacity: 0; transition: opacity .45s ease; }
+.loop-art--fund { width: 62%; height: auto; }
+.loop-art--crit { width: 38%; height: auto; }
+.loop-art.is-on { opacity: 1; }
+.loop-art g[class^="fa-"], .loop-art .ci { transform-box: fill-box; transform-origin: 50% 50%; }
+.loop-art .fa-grow, .loop-art .ci { transform-origin: 50% 100%; }
+.loop-art.is-on .fa-pop   { animation: fa-pop .7s cubic-bezier(.3,1.3,.5,1) both; }
+.loop-art.is-on .fa-drop  { animation: fa-drop .85s cubic-bezier(.25,.8,.3,1) both; }
+.loop-art.is-on .fa-slide { animation: fa-slide .7s cubic-bezier(.25,.8,.3,1) both; }
+.loop-art.is-on .fa-grow  { animation: fa-grow .75s cubic-bezier(.3,1.25,.5,1) both; }
+.loop-art.is-on .fa-ring  { animation: fa-ring .9s cubic-bezier(.2,.7,.2,1) both; }
+.loop-art.is-on g[class^="fa-"] { animation-delay: calc(.15s + var(--i, 0) * .14s); }
+.loop-art.is-on .fa-ring { animation-delay: calc(.55s + var(--i, 0) * .16s); }
+.loop-art.is-on .ci { animation: .7s cubic-bezier(.3,1.3,.5,1) calc(.15s + var(--i) * .13s) both; }
+.loop-art.is-on .ci-pop, .loop-art.is-on .ci-grow { animation-name: ci-pop; }
+.loop-art.is-on .ci-up    { animation-name: ci-up; }
+.loop-art.is-on .ci-slide { animation-name: ci-slide; }
+.loop-art.is-on .ci-left  { animation-name: ci-left; }
+.loop-art.is-on .ci-right { animation-name: ci-right; }
+.loop-art.is-on .ci-grow  { transform-origin: 50% 50%; }
+@media (prefers-reduced-motion: reduce) { .loop-art g[class^="fa-"], .loop-art .ci { animation: none !important; } }
+</style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top__in">
+      <a class="top__logo" href="./" aria-label="Zcash Labs home"><img src="assets/brand/zcash-labs-logo-dark.svg" alt="Zcash Labs" width="180" height="35" /></a>
+      <nav class="nav" aria-label="Main"><a href="./">Home</a><a href="projects.html">Projects</a><a href="funding.html">Funding</a><a href="blog.html">Blog</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero hero--brand" aria-labelledby="page-title">
+      <h1 class="h-hero rv" id="page-title">Brand assets</h1>
+      <div class="lede rv" style="--d:.08s">
+        <p>Our logos, colours and type, for anyone writing about Zcash Labs or designing with us. Grab the whole kit, or pick single files below.</p>
+        <p class="hero__cta"><a class="btn" href="#" data-kit>Download brand kit</a></p>
+      </div>
+    </section>
+
+    <section class="wrap sec" id="logo" aria-labelledby="logo-title">
+      <div class="sec__head"><h2 class="h-sec rv" id="logo-title">Logo</h2></div>
+      <h3 class="minor minor--first rv">Lockup</h3>
+      <ul class="tiles"><li class="tile rv"><div class="tile__stage"><img src="assets/brand/zcash-labs-logo-dark.svg" alt="Zcash Labs logo" width="189" height="37" /></div><div class="tile__foot"><span>For light backgrounds</span><span class="tile__dl"><a href="assets/brand/zcash-labs-logo-dark.svg" download>SVG</a><a href="assets/brand/zcash-labs-logo-dark.svg" data-png="zcash-labs-logo-dark">PNG</a></span></div></li><li class="tile tile--dark rv"><div class="tile__stage"><img src="assets/brand/zcash-labs-logo-light.svg" alt="Zcash Labs logo, light" width="189" height="37" /></div><div class="tile__foot"><span>For dark backgrounds</span><span class="tile__dl"><a href="assets/brand/zcash-labs-logo-light.svg" download>SVG</a><a href="assets/brand/zcash-labs-logo-light.svg" data-png="zcash-labs-logo-light">PNG</a></span></div></li></ul>
+      <h3 class="minor rv">Brandmark</h3>
+      <ul class="tiles tiles--marks"><li class="tile tile--mark rv"><div class="tile__stage"><img src="assets/brand/zcash-labs-mark-dark.svg" alt="Zcash Labs mark" width="72" height="72" /></div><div class="tile__foot"><span>For light backgrounds</span><span class="tile__dl"><a href="assets/brand/zcash-labs-mark-dark.svg" download>SVG</a><a href="assets/brand/zcash-labs-mark-dark.svg" data-png="zcash-labs-mark-dark">PNG</a></span></div></li><li class="tile tile--dark tile--mark rv"><div class="tile__stage"><img src="assets/brand/zcash-labs-mark-light.svg" alt="Zcash Labs mark, light" width="72" height="72" /></div><div class="tile__foot"><span>For dark backgrounds</span><span class="tile__dl"><a href="assets/brand/zcash-labs-mark-light.svg" download>SVG</a><a href="assets/brand/zcash-labs-mark-light.svg" data-png="zcash-labs-mark-light">PNG</a></span></div></li></ul>
+      <h3 class="minor rv">Guidelines</h3>
+      <ul class="rules"><li class="rule rv" style="--d:0.00s"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7.25" stroke="currentColor" stroke-width="1.2"/><path d="M5 8.2 7 10.2 11 6" stroke="currentColor" stroke-width="1.3"/></svg><span>Use the full logo when there is room, and the mark for small spaces like avatars</span></li><li class="rule rv" style="--d:0.06s"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7.25" stroke="currentColor" stroke-width="1.2"/><path d="M5 8.2 7 10.2 11 6" stroke="currentColor" stroke-width="1.3"/></svg><span>Leave clear space around the logo of at least half the mark&rsquo;s width</span></li><li class="rule rv" style="--d:0.12s"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7.25" stroke="currentColor" stroke-width="1.2"/><path d="M5 8.2 7 10.2 11 6" stroke="currentColor" stroke-width="1.3"/></svg><span>Use the dark logo on light backgrounds and the light logo on dark ones</span></li><li class="rule rv" style="--d:0.18s"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7.25" stroke="currentColor" stroke-width="1.2"/><path d="M5 8.2 7 10.2 11 6" stroke="currentColor" stroke-width="1.3"/></svg><span>Use the logo as provided: no stretching, recolouring or effects</span></li></ul>
+    </section>
+
+    <section class="wrap sec" id="colours" aria-labelledby="colours-title">
+      <div class="sec__head"><h2 class="h-sec rv" id="colours-title">Colours</h2><p class="sub rv">Click a value to copy it.</p></div>
+      <ul class="sws"><li class="sw2 rv sw2--dark" style="--sw:#1B1A1B;--d:0.00s"><span class="sw2__name">Ink</span><button type="button" class="sw2__hex" data-copy="#1B1A1B" aria-label="#1B1A1B, click to copy">#1B1A1B</button></li><li class="sw2 rv sw2--dark" style="--sw:#4D4D4D;--d:0.06s"><span class="sw2__name">Dither</span><button type="button" class="sw2__hex" data-copy="#4D4D4D" aria-label="#4D4D4D, click to copy">#4D4D4D</button></li><li class="sw2 rv sw2--dark" style="--sw:#6F6F6F;--d:0.12s"><span class="sw2__name">Grey</span><button type="button" class="sw2__hex" data-copy="#6F6F6F" aria-label="#6F6F6F, click to copy">#6F6F6F</button></li><li class="sw2 rv" style="--sw:#CFCFCF;--d:0.18s"><span class="sw2__name">Line</span><button type="button" class="sw2__hex" data-copy="#CFCFCF" aria-label="#CFCFCF, click to copy">#CFCFCF</button></li><li class="sw2 rv" style="--sw:#FFFFFF;--d:0.24s"><span class="sw2__name">Paper</span><button type="button" class="sw2__hex" data-copy="#FFFFFF" aria-label="#FFFFFF, click to copy">#FFFFFF</button></li></ul>
+    </section>
+
+    <section class="wrap sec" id="type" aria-labelledby="type-title">
+      <div class="sec__head"><h2 class="h-sec rv" id="type-title">Typography</h2></div>
+      <div class="fonts">
+        <div class="fcard2 rv"><span class="fcard2__glyph fcard2__glyph--serif" aria-hidden="true">Aa</span>
+          <p class="fcard2__role">Headings</p><p class="fcard2__name fcard2__name--serif">Lora</p>
+          <p class="fcard2__meta">Regular 400 &middot; <a href="https://fonts.google.com/specimen/Lora" target="_blank" rel="noopener">Google Fonts</a></p>
+          <p class="fcard2__chars fcard2__chars--serif" aria-hidden="true">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />abcdefghijklmnopqrstuvwxyz<br />0123456789 &amp;@?!</p></div>
+        <div class="fcard2 rv" style="--d:.08s"><span class="fcard2__glyph" aria-hidden="true">Aa</span>
+          <p class="fcard2__role">Body and interface</p><p class="fcard2__name">Geist</p>
+          <p class="fcard2__meta">Regular 400, Medium 500 &middot; <a href="https://vercel.com/font" target="_blank" rel="noopener">Vercel</a></p>
+          <p class="fcard2__chars" aria-hidden="true">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />abcdefghijklmnopqrstuvwxyz<br />0123456789 &amp;@?!</p></div>
+      </div>
+      <h3 class="minor rv">Type scale</h3>
+      <ul class="scale rv">
+        <li><span class="h-hero">Making private money</span><span class="scale__spec">Page title &middot; Lora 47/54 &middot; 36/42 on phones</span></li>
+        <li><span class="h-sec">Projects &amp; infrastructure</span><span class="scale__spec">Section title &middot; Lora 38/42 &middot; 30/34 on phones</span></li>
+        <li><span class="scale__sub">Building the tools, infrastructure and communities that Zcash needs to grow.</span><span class="scale__spec">Subheading &middot; Geist 16/24</span></li>
+        <li><span class="scale__title">Understand the fit</span><span class="scale__spec">Item title &middot; Geist Medium 14/24</span></li>
+        <li><span class="scale__body">We help businesses and builders bring Zcash into everyday use.</span><span class="scale__spec">Body &middot; Geist 14/24</span></li>
+        <li><span class="scale__small">19 November 2026 &middot; 2 min read</span><span class="scale__spec">Caption &middot; Geist 13/16</span></li>
+      </ul>
+    </section>
+
+    <section class="wrap sec illo" id="illustration" aria-labelledby="illo-title">
+      <div class="illo__stage rv" aria-hidden="true"><svg class="loop-art loop-art--fund" viewBox="0 0 210 150" width="210" height="150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g filter="url(#fx-squares)"><g transform="translate(0 6)"><g class="fa-pop" style="--i:0"><path d="M27.06 77.00 L105.00 122.00 L105.00 130.00 L27.06 85.00Z" fill="#5B5B5B"/><path d="M182.94 77.00 L105.00 122.00 L105.00 130.00 L182.94 85.00Z" fill="#3F3F3F"/><path d="M105.00 32.00 L182.94 77.00 L105.00 122.00 L27.06 77.00Z" fill="#D2D2D2"/></g><g class="fa-drop" style="--i:2"><path d="M65.16 31.00 L105.00 54.00 L105.00 100.00 L65.16 77.00Z" fill="#5B5B5B"/><path d="M144.84 31.00 L105.00 54.00 L105.00 100.00 L144.84 77.00Z" fill="#3F3F3F"/><path d="M105.00 8.00 L144.84 31.00 L105.00 54.00 L65.16 31.00Z" fill="#C0C0C0"/></g></g></g></svg><svg class="loop-art loop-art--crit" viewBox="0 0 124 124" width="124" height="124" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g filter="url(#fx-squares)"><g transform="scale(1.3)"><g class="ci ci-up" style="--i:1"><path d="M24 22 L28.2 17.8 L68.2 17.8 L64 22Z" fill="#DADADA"/><path d="M64 22 L68.2 17.8 L68.2 37.8 L64 42Z" fill="#6E6E6E"/><rect x="24" y="22" width="40" height="20" rx="0" fill="#BEBEBE"/><rect x="28" y="27" width="22" height="3" fill="#6A6A6A"/></g><g class="ci ci-pop" style="--i:0"><path d="M12 34 L19 27 L81 27 L74 34Z" fill="#D6D6D6"/><path d="M74 34 L81 27 L81 71 L74 78Z" fill="#4A4A4A"/><rect x="12" y="34" width="62" height="44" rx="3" fill="#A4A4A4"/></g><g class="ci ci-slide" style="--i:2"><path d="M52 46 L56.2 41.8 L82.2 41.8 L78 46Z" fill="#8E8E8E"/><path d="M78 46 L82.2 41.8 L82.2 61.8 L78 66Z" fill="#2E2E2E"/><rect x="52" y="46" width="26" height="20" rx="3" fill="#5B5B5B"/><circle cx="61" cy="56" r="3.5" fill="#EDEDED"/></g></g></g></svg><svg class="loop-art loop-art--fund" viewBox="0 0 210 150" width="210" height="150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g filter="url(#fx-squares)"><g transform="translate(-29 20)"><g class="fa-drop" style="--i:0"><path d="M73.82 18.00 L105.00 36.00 L105.00 76.00 L73.82 58.00Z" fill="#5B5B5B"/><path d="M136.18 18.00 L105.00 36.00 L105.00 76.00 L136.18 58.00Z" fill="#3F3F3F"/><path d="M105.00 0.00 L136.18 18.00 L105.00 36.00 L73.82 18.00Z" fill="#C0C0C0"/></g><g class="fa-slide" style="--i:3"><path d="M113.66 43.00 L139.64 58.00 L139.64 68.00 L113.66 53.00Z" fill="#5B5B5B"/><path d="M153.50 50.00 L139.64 58.00 L139.64 68.00 L153.50 60.00Z" fill="#3F3F3F"/><path d="M127.52 35.00 L153.50 50.00 L139.64 58.00 L113.66 43.00Z" fill="#CFCFCF"/></g><g class="fa-drop" style="--i:1"><path d="M130.98 51.00 L162.16 69.00 L162.16 109.00 L130.98 91.00Z" fill="#5B5B5B"/><path d="M193.33 51.00 L162.16 69.00 L162.16 109.00 L193.33 91.00Z" fill="#3F3F3F"/><path d="M162.16 33.00 L193.33 51.00 L162.16 69.00 L130.98 51.00Z" fill="#C0C0C0"/></g></g></g></svg><svg class="loop-art loop-art--crit" viewBox="0 0 124 124" width="124" height="124" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g filter="url(#fx-squares)"><g transform="scale(1.3)"><g class="ci ci-pop" style="--i:0"><path d="M29 7 L77 7 L77 73 L72 73 L72 12 L29 12Z" fill="#6A6A6A"/><path d="M28 8 L31.5 4.5 L75.5 4.5 L72 8Z" fill="#D4D4D4"/><path d="M72 8 L75.5 4.5 L75.5 68.5 L72 72Z" fill="#5A5A5A"/><rect x="28" y="8" width="44" height="64" rx="0" fill="#B4B4B4"/></g><g class="ci ci-up" style="--i:1"><path d="M70 24 L75 19 L75 75 L70 80Z" fill="#4F4F4F"/><path d="M22 14 L27 9 L55 9 L60 14Z" fill="#F4F4F4"/><path d="M22 14 L60 14 L70 24 L70 80 L22 80Z" fill="#E6E6E6"/><path d="M60 14 L70 24 L60 24Z" fill="#9A9A9A"/><rect x="30" y="32" width="30" height="4" fill="#7A7A7A"/><rect x="30" y="42" width="32" height="4" fill="#7A7A7A"/><rect x="30" y="52" width="24" height="4" fill="#7A7A7A"/></g><g class="ci ci-grow" style="--i:2"><circle cx="66" cy="72" r="14" fill="#3A3A3A"/><path d="M59 72 L64 77 L73 67" stroke="#F0F0F0" stroke-width="4" fill="none" stroke-linecap="square"/></g></g></g></svg><svg class="loop-art loop-art--fund" viewBox="0 0 210 150" width="210" height="150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g filter="url(#fx-squares)"><g transform="translate(0 27)"><g class="fa-drop" style="--i:0"><path d="M44.38 71.00 L105.00 106.00 L105.00 120.00 L44.38 85.00Z" fill="#5B5B5B"/><path d="M165.62 71.00 L105.00 106.00 L105.00 120.00 L165.62 85.00Z" fill="#3F3F3F"/><path d="M105.00 36.00 L165.62 71.00 L105.00 106.00 L44.38 71.00Z" fill="#C0C0C0"/></g><g class="fa-drop" style="--i:1"><path d="M44.38 51.00 L105.00 86.00 L105.00 100.00 L44.38 65.00Z" fill="#5B5B5B"/><path d="M165.62 51.00 L105.00 86.00 L105.00 100.00 L165.62 65.00Z" fill="#3F3F3F"/><path d="M105.00 16.00 L165.62 51.00 L105.00 86.00 L44.38 51.00Z" fill="#C0C0C0"/></g><g class="fa-drop" style="--i:2"><path d="M44.38 31.00 L105.00 66.00 L105.00 80.00 L44.38 45.00Z" fill="#5B5B5B"/><path d="M165.62 31.00 L105.00 66.00 L105.00 80.00 L165.62 45.00Z" fill="#3F3F3F"/><path d="M105.00 -4.00 L165.62 31.00 L105.00 66.00 L44.38 31.00Z" fill="#C0C0C0"/></g><g class="fa-drop" style="--i:3"><path d="M44.38 11.00 L105.00 46.00 L105.00 60.00 L44.38 25.00Z" fill="#5B5B5B"/><path d="M165.62 11.00 L105.00 46.00 L105.00 60.00 L165.62 25.00Z" fill="#3F3F3F"/><path d="M105.00 -24.00 L165.62 11.00 L105.00 46.00 L44.38 11.00Z" fill="#C0C0C0"/></g></g></g></svg><svg class="loop-art loop-art--crit" viewBox="0 0 124 124" width="124" height="124" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g filter="url(#fx-squares)"><g transform="scale(1.3)"><g class="ci ci-left" style="--i:0"><polyline points="34,26 18,44 34,62" stroke="#4A4A4A" stroke-width="9" fill="none" stroke-linejoin="miter" stroke-linecap="square"/><polyline points="30,30 14,48 30,66" stroke="#C8C8C8" stroke-width="9" fill="none" stroke-linejoin="miter" stroke-linecap="square"/></g><g class="ci ci-pop" style="--i:1"><polygon points="55,22 64,22 45,76 36,76" fill="#4A4A4A" transform="translate(4 -4)"/><polygon points="55,22 64,22 45,76 36,76" fill="#9E9E9E"/></g><g class="ci ci-right" style="--i:2"><polyline points="70,26 86,44 70,62" stroke="#4A4A4A" stroke-width="9" fill="none" stroke-linejoin="miter" stroke-linecap="square"/><polyline points="66,30 82,48 66,66" stroke="#C8C8C8" stroke-width="9" fill="none" stroke-linejoin="miter" stroke-linecap="square"/></g></g></g></svg><svg class="loop-art loop-art--fund" viewBox="0 0 210 150" width="210" height="150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g filter="url(#fx-squares)"><g transform="translate(0 -1)"><g class="fa-ring" style="--i:2"><path d="M158.69 116.00 L153.81 118.58 L148.55 120.91 L142.97 122.97 L137.09 124.73 L130.97 126.20 L124.65 127.35 L118.19 128.17 L111.62 128.67 L105.00 128.84 L98.38 128.67 L91.81 128.17 L85.35 127.35 L79.03 126.20 L72.91 124.73 L67.03 122.97 L61.45 120.91 L56.19 118.58 L51.31 116.00 L46.83 113.18 L42.80 110.15 L39.24 106.92 L36.18 103.53 L33.65 99.99 L31.65 96.35 L30.22 92.61 L29.35 88.82 L29.07 85.00 L29.35 81.18 L30.22 77.39 L31.65 73.65 L33.65 70.01 L36.18 66.47 L39.24 63.08 L42.80 59.85 L46.83 56.82 L51.31 54.00 L56.19 51.42 L61.45 49.09 L67.03 47.03 L72.91 45.27 L79.03 43.80 L85.35 42.65 L91.81 41.83 L98.38 41.33 L105.00 41.16 L111.62 41.33 L118.19 41.83 L124.65 42.65 L130.97 43.80 L137.09 45.27 L142.97 47.03 L148.55 49.09 L153.81 51.42 L158.69 54.00 L163.17 56.82 L167.20 59.85 L170.76 63.08 L173.82 66.47 L176.35 70.01 L178.35 73.65 L179.78 77.39 L180.65 81.18 L180.93 85.00 L180.65 88.82 L179.78 92.61 L178.35 96.35 L176.35 99.99 L173.82 103.53 L170.76 106.92 L167.20 110.15 L163.17 113.18Z" fill="#E2E2E2"/></g><g class="fa-ring" style="--i:1"><path d="M144.84 108.00 L141.21 109.92 L137.31 111.64 L133.17 113.17 L128.81 114.48 L124.27 115.57 L119.58 116.42 L114.78 117.03 L109.91 117.40 L105.00 117.53 L100.09 117.40 L95.22 117.03 L90.42 116.42 L85.73 115.57 L81.19 114.48 L76.83 113.17 L72.69 111.64 L68.79 109.92 L65.16 108.00 L61.84 105.91 L58.85 103.66 L56.21 101.26 L53.94 98.75 L52.06 96.12 L50.58 93.42 L49.52 90.65 L48.88 87.83 L48.66 85.00 L48.88 82.17 L49.52 79.35 L50.58 76.58 L52.06 73.88 L53.94 71.25 L56.21 68.74 L58.85 66.34 L61.84 64.09 L65.16 62.00 L68.79 60.08 L72.69 58.36 L76.83 56.83 L81.19 55.52 L85.73 54.43 L90.42 53.58 L95.22 52.97 L100.09 52.60 L105.00 52.47 L109.91 52.60 L114.78 52.97 L119.58 53.58 L124.27 54.43 L128.81 55.52 L133.17 56.83 L137.31 58.36 L141.21 60.08 L144.84 62.00 L148.16 64.09 L151.15 66.34 L153.79 68.74 L156.06 71.25 L157.94 73.88 L159.42 76.58 L160.48 79.35 L161.12 82.17 L161.34 85.00 L161.12 87.83 L160.48 90.65 L159.42 93.42 L157.94 96.12 L156.06 98.75 L153.79 101.26 L151.15 103.66 L148.16 105.91Z" fill="#D0D0D0"/></g><g class="fa-ring" style="--i:0"><path d="M130.98 100.00 L128.62 101.25 L126.07 102.38 L123.37 103.37 L120.53 104.23 L117.57 104.93 L114.51 105.49 L111.38 105.89 L108.20 106.13 L105.00 106.21 L101.80 106.13 L98.62 105.89 L95.49 105.49 L92.43 104.93 L89.47 104.23 L86.63 103.37 L83.93 102.38 L81.38 101.25 L79.02 100.00 L76.85 98.64 L74.90 97.17 L73.18 95.61 L71.70 93.97 L70.47 92.26 L69.51 90.49 L68.82 88.68 L68.40 86.85 L68.26 85.00 L68.40 83.15 L68.82 81.32 L69.51 79.51 L70.47 77.74 L71.70 76.03 L73.18 74.39 L74.90 72.83 L76.85 71.36 L79.02 70.00 L81.38 68.75 L83.93 67.62 L86.63 66.63 L89.47 65.77 L92.43 65.07 L95.49 64.51 L98.62 64.11 L101.80 63.87 L105.00 63.79 L108.20 63.87 L111.38 64.11 L114.51 64.51 L117.57 65.07 L120.53 65.77 L123.37 66.63 L126.07 67.62 L128.62 68.75 L130.98 70.00 L133.15 71.36 L135.10 72.83 L136.82 74.39 L138.30 76.03 L139.53 77.74 L140.49 79.51 L141.18 81.32 L141.60 83.15 L141.74 85.00 L141.60 86.85 L141.18 88.68 L140.49 90.49 L139.53 92.26 L138.30 93.97 L136.82 95.61 L135.10 97.17 L133.15 98.64Z" fill="#BDBDBD"/></g><g class="fa-grow" style="--i:0"><path d="M84.22 35.00 L105.00 47.00 L105.00 97.00 L84.22 85.00Z" fill="#5B5B5B"/><path d="M125.78 35.00 L105.00 47.00 L105.00 97.00 L125.78 85.00Z" fill="#3F3F3F"/><path d="M105.00 23.00 L125.78 35.00 L105.00 47.00 L84.22 35.00Z" fill="#C0C0C0"/></g></g></g></svg><svg class="loop-art loop-art--crit" viewBox="0 0 124 124" width="124" height="124" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g filter="url(#fx-squares)"><g transform="scale(1.3)"><g class="ci ci-up" style="--i:1"><path d="M9.6 58.8 L9.6 49.12 Q9.6 41.199999999999996 18.24 41.199999999999996 L29.76 41.199999999999996 Q38.4 41.199999999999996 38.4 49.12 L38.4 58.8Z" fill="#9A9A9A"/><path d="M29.04 41.199999999999996 Q38.4 41.199999999999996 38.4 49.12 L38.4 58.8 L29.04 58.8Z" fill="#6A6A6A"/><circle cx="24" cy="32.4" r="6.4" fill="#9A9A9A"/><path d="M24 26.0 A6.4 6.4 0 0 1 24 38.8Z" fill="#6A6A6A"/></g><g class="ci ci-up" style="--i:2"><path d="M57.6 58.8 L57.6 49.12 Q57.6 41.199999999999996 66.24 41.199999999999996 L77.76 41.199999999999996 Q86.4 41.199999999999996 86.4 49.12 L86.4 58.8Z" fill="#9A9A9A"/><path d="M77.04 41.199999999999996 Q86.4 41.199999999999996 86.4 49.12 L86.4 58.8 L77.04 58.8Z" fill="#6A6A6A"/><circle cx="72" cy="32.4" r="6.4" fill="#9A9A9A"/><path d="M72 26.0 A6.4 6.4 0 0 1 72 38.8Z" fill="#6A6A6A"/></g><g class="ci ci-pop" style="--i:0"><path d="M30.0 59.0 L30.0 46.9 Q30.0 37.0 40.8 37.0 L55.2 37.0 Q66.0 37.0 66.0 46.9 L66.0 59.0Z" fill="#DADADA"/><path d="M54.3 37.0 Q66.0 37.0 66.0 46.9 L66.0 59.0 L54.3 59.0Z" fill="#8C8C8C"/><circle cx="48" cy="26.0" r="8.0" fill="#DADADA"/><path d="M48 18.0 A8.0 8.0 0 0 1 48 34.0Z" fill="#8C8C8C"/></g></g></g></svg></div>
+      <div class="rv" style="--d:.08s">
+        <h2 class="h-sec" id="illo-title">Illustration</h2>
+        <p class="lede illo__text">Our illustrations are simple isometric shapes, rendered as a 1-bit ordered dither (Bayer 8&times;8) in #4D4D4D on white, with a soft light from the top left.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mf" id="contact">
+    <div class="mf__sky">
+      <div class="wrap mf__cta rv">
+        <h2 class="mf__title">Start a conversation</h2>
+        <p class="mf__sub">Whether you&rsquo;re exploring Zcash for the first time or already working on an integration, we&rsquo;d like to hear what you have in mind. We work with projects, developers, and independent teams on everything from technical challenges to new products and infrastructure.</p>
+        <p class="mf__sub mf__sub--em">Tell us what you&rsquo;re building and we&rsquo;ll take it from there.</p>
+        <button type="button" class="mf__btn" data-copy="hello@zcashlabs.org" aria-label="hello@zcashlabs.org, click to copy"><span>hello@zcashlabs.org</span><svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      </div>
+    </div>
+    <canvas class="mf__glow" aria-hidden="true"></canvas>
+    <div class="mf__base">
+      <div class="wrap mf__grid">
+        <a class="mf__brand" href="./" aria-label="Zcash Labs home"><img src="assets/brand/zcash-labs-logo-dark.svg" alt="Zcash Labs" width="189" height="37" /></a>
+        <nav class="mf__cols" aria-label="Footer">
+          <div class="mf__col"><p class="mf__h">Explore</p><a href="./">Home</a><a href="projects.html">Projects</a><a href="funding.html">Funding</a><a href="blog.html">Blog</a></div>
+          <div class="mf__col"><p class="mf__h">Projects</p><a href="projects.html#ztreamer">ztreamer</a><a href="projects.html#fastz">fastz.cash</a><a href="projects.html#zypherpunk">Zypherpunk</a><a href="projects.html#zcashto">zcashto.cash</a></div>
+          <div class="mf__col"><p class="mf__h">Resources</p><a href="funding.html#how">How funding works</a><a href="funding.html#faq">FAQ</a><a href="brand.html">Brand</a></div>
+          <div class="mf__col"><p class="mf__h">Connect</p><a href="https://x.com/ZcashLabs" target="_blank" rel="noopener">X</a><a href="https://github.com/zcashlabs" target="_blank" rel="noopener">GitHub</a><button type="button" data-copy="hello@zcashlabs.org" aria-label="hello@zcashlabs.org, click to copy">Email</button></div>
+        </nav>
+      </div>
+      <div class="wrap mf__bottom">
+        <p class="mf__copy">&copy; 2026 Zcash Labs. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="diagrams.js" defer></script>
+  <script src="v3.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
+  <script>
+  // PNG files and the brand kit are made in the browser from the SVG originals
+  (function () {
+    var FILES = ['zcash-labs-logo-dark', 'zcash-labs-logo-light', 'zcash-labs-mark-dark', 'zcash-labs-mark-light'];
+    var README = 'Zcash Labs brand kit\n\nLogo\n  zcash-labs-logo-dark   full logo, for light backgrounds\n  zcash-labs-logo-light  full logo, for dark backgrounds\n\nMark\n  zcash-labs-mark-dark   the mark, for light backgrounds\n  zcash-labs-mark-light  the mark, for dark backgrounds\n\nUse the full logo wherever there is room; use the mark on its own for small spaces.\nLeave clear space around the logo of at least half the mark\'s width.\nDo not stretch, rotate, recolour or add effects to the logo.\n\nColours\n  Ink     #1B1A1B\n  Dither  #4D4D4D\n  Grey    #6F6F6F\n  Line    #CFCFCF\n  Paper   #FFFFFF\n\nType\n  Headings  Lora Regular   https://fonts.google.com/specimen/Lora\n  Body      Geist          https://vercel.com/font\n\nhello@zcashlabs.org\n';
+    function svgText(name) { return fetch('assets/brand/' + name + '.svg').then(function (r) { return r.text(); }); }
+    function toPng(text, height) {
+      return new Promise(function (res, rej) {
+        var img = new Image();
+        img.onload = function () {
+          var k = height / img.naturalHeight, c = document.createElement('canvas');
+          c.width = Math.round(img.naturalWidth * k); c.height = height;
+          c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+          c.toBlob(function (b) { b ? res(b) : rej(); }, 'image/png');
+        };
+        img.onerror = rej;
+        img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(text);
+      });
+    }
+    function save(blob, name) {
+      var a = document.createElement('a'), u = URL.createObjectURL(blob);
+      a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(u); }, 1000);
+    }
+    var SIZE = function (name) { return name.indexOf('logo') >= 0 ? 296 : 512; };
+    document.querySelectorAll('[data-png]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        var n = a.getAttribute('data-png');
+        svgText(n).then(function (t) { return toPng(t, SIZE(n)); }).then(function (b) { save(b, n + '.png'); }, function () { location.href = a.href; });
+      });
+    });
+    var kit = document.querySelector('[data-kit]');
+    if (kit) kit.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (!window.JSZip) return;
+      var zip = new JSZip(), dir = zip.folder('zcash-labs-brand-kit');
+      dir.file('README.txt', README);
+      Promise.all(FILES.map(function (n) {
+        return svgText(n).then(function (t) {
+          dir.file(n + '.svg', t);
+          return toPng(t, SIZE(n)).then(function (b) { dir.file(n + '.png', b); });
+        });
+      })).then(function () { return zip.generateAsync({ type: 'blob' }); })
+        .then(function (b) { save(b, 'zcash-labs-brand-kit.zip'); });
+    });
+  })();
+  </script>
+  <script>
+  // Illustration: step through the drawings, each one fading in and building itself up again
+  (function () {
+    var arts = [].slice.call(document.querySelectorAll('.illo__stage .loop-art')); if (!arts.length) return;
+    var i = 0, still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function show(n) { arts.forEach(function (a) { a.classList.remove('is-on'); }); void arts[n].getBoundingClientRect(); arts[n].classList.add('is-on'); }
+    show(0); if (still) return;
+    setInterval(function () { if (document.hidden) return; i = (i + 1) % arts.length; show(i); }, 3200);
+  })();
+  </script>
+  <script src="v3-2.js" defer></script>
+</body>
+</html>
